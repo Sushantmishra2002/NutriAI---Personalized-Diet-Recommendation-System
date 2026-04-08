@@ -220,16 +220,40 @@ POST /predict/macros
 ## 📸 Output Screenshots
 
 ### 🔐 Authentication Pages
-> *(Add your screenshots here)*
+<img width="1364" height="655" alt="login" src="https://github.com/user-attachments/assets/cfcf3783-e865-4ba8-9166-0549f2341bce" />
+
+---
+
+<img width="1366" height="768" alt="Signup" src="https://github.com/user-attachments/assets/35fcac1f-312b-4dad-b778-35aa7826ce74" />
+
+---
+
+![Setup](https://github.com/user-attachments/assets/6f15916c-4122-4b3d-8312-b3450fd78c41)
+
+
+### 📊 Home
+
+<img width="1356" height="655" alt="Capture" src="https://github.com/user-attachments/assets/1f5bdddb-4aff-418b-bde7-0edcdf5d1605" />
+
+
+---
+
+<img width="1360" height="651" alt="2" src="https://github.com/user-attachments/assets/bc639b3a-6f67-4274-a7fe-7f7ad69c8273" />
+
+---
 
 ### 📊 Dashboard
-> *(Add your screenshots here)*
+
+![Dashboard](https://github.com/user-attachments/assets/3f09c258-fd77-43f8-a29c-a124162c8f49)
+---
 
 ### 🍽️ Meal Plan
-> *(Add your screenshots here)*
+![plan](https://github.com/user-attachments/assets/3bbe70ea-ec1b-4ecd-9dee-c46b8e3d43fe)
+
+---
 
 ### 📝 Food Logging
-> *(Add your screenshots here)*
+![food_log](https://github.com/user-attachments/assets/7d007157-7e25-4ab4-a320-092dcc8378a3)
 
 ---
 
